@@ -1,0 +1,33 @@
+git init
+git config --global user.name "name"
+git config --global user.email "name 30@gmail.com"
+
+git config --list
+
+notepad student.txt
+
+git add student.txt
+
+git commit -m "add student details"
+
+notepad student.txt
+git add student.txt
+git commit -m "add a experiment details"
+
+notepad student.txt
+git add student.txt
+git commit -m "add purpose experiment"
+
+notepad student.txt
+git add student.txt
+git commit -m "add labarotary records"
+
+git log --oneline
+git log -p
+git log --author = "name" --oneline
+git log --since = "2026-10-01" --until = "2026-10-24" oneline
+
+git show f905c37
+git blame student.txt
+git log -n5 --oneline >audit-repoort
+git blame student.txt >>audit-reoport.txt

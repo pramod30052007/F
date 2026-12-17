@@ -1,0 +1,27 @@
+git init
+git branch -M main.
+git config --global user.name "Name"
+git config --global user.email "Name 30 @ gmail.com"
+git config --list
+git clone URL.
+git status.
+notepad read.txt
+git add read.txt
+git commit -m "prepare a stable version 1.0"
+git remote add origin URL.
+git remote --v
+git push origin main.
+git tag v1.0
+git tag
+git tag -a v1.1 -m "release v1.1 : stable project with updated documentation"
+git tag
+git show v1.0
+git show v1.1
+git remote --v
+git push origin v1.0
+git push origin v1.1
+git push origin --tags.
+git checkout v1.0
+git checkout main.
+git status
+git tag.

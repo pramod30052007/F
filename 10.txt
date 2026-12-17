@@ -1,0 +1,27 @@
+git init
+git clone <URL>
+git config --list
+git branch -M main
+pwd
+git status
+git remote -v
+git remote add origin <URL>
+notepad calculator.py
+notepad test-calculator.py
+ls
+python --version
+python -m unittest -v
+py --version
+mkdir -p .github/workflows
+notepad ci.yml
+ls -la .github/workflows
+ls
+ls .github/workflows
+cp calculator.py git-exp10/
+cp test-calculator.py git-exp10/
+mkdir -p git-exp10/.github/workflows
+cp .github/workflows/ci.yml git-exp10/.github/workflows/
+cd git-exp10
+git status
+git commit -m "Add Python CI Automation & unittests"
+git push origin main

@@ -1,0 +1,31 @@
+git init
+
+git clone URL
+
+git remote add origin URL
+
+echo "first file master" > first.txt
+
+git add first.txt
+
+git commit -m "first file commited"
+
+git push -u origin master
+
+git checkout -b f-branch
+
+echo "Small changes is first file" >> first.txt
+
+git add first.txt
+
+git commit -m "small changes done"
+
+git push origin f-branch
+
+echo "made changes according reviewer feedback" >> first.txt
+
+git add first.txt
+
+git commit -m "new changes"
+
+git push origin f-branch
